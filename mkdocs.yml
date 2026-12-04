@@ -1,0 +1,113 @@
+site_name: GH-300 GitHub Copilot Study Guide
+site_description: Practice material and study notes for the Microsoft GitHub Copilot certification.
+site_url: https://haisapporo.github.io/gh-300-study-guide/
+repo_url: https://github.com/HaiSapporo/gh-300-study-guide
+repo_name: HaiSapporo/gh-300-study-guide
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+copyright: Copyright &copy; 2026 <a href="https://github.com/Cloud2BR-MSFTLearningHub" target="_blank" rel="noopener">Cloud2BR OSS - Learning Hub</a>
+
+theme:
+  name: material
+  logo: assets/images/cloud2br-logo.png
+  favicon: assets/images/cloud2br-logo.png
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    scheme: default
+    primary: blue
+    accent: blue
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: vi
+          name: Tiếng Việt
+          build: true
+          site_name: Tài liệu ôn tập GH-300 GitHub Copilot
+          nav_translations:
+            Home: Trang chủ
+            Exam Preparation: Chuẩn bị thi
+            Study plan and readiness: Kế hoạch ôn tập và mức sẵn sàng
+            Objective coverage map: Bản đồ bao phủ mục tiêu
+            Six practical labs: Sáu bài thực hành
+            Weighted mock exam: Bài thi thử có trọng số
+            Microsoft Learn Paths: Lộ trình Microsoft Learn
+            Fundamentals Part 1: Fundamentals Phần 1
+            Fundamentals Part 2: Fundamentals Phần 2
+            Study Modules: Các chương ôn tập
+            Responsible AI: AI có trách nhiệm
+            Copilot features: Tính năng Copilot
+            Data and architecture: Dữ liệu và kiến trúc
+            Prompt engineering: Prompt engineering
+            Developer productivity: Năng suất phát triển
+            Privacy and safeguards: Quyền riêng tư và bảo vệ
+            Foundation Questions: Câu hỏi nền tảng
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.highlight
+  - pymdownx.snippets:
+      check_paths: true
+      base_path:
+        - .
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_div_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - toc:
+      permalink: true
+
+extra_css:
+  - assets/css/custom.css
+extra_javascript:
+  - assets/js/logo-link.js
+  - assets/js/external-links.js
+  - assets/js/checklists.js
+  - path: assets/js/mermaid.js
+    type: module
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Cloud2BR-MSFTLearningHub
+      name: Cloud2BR OSS - Learning Hub
+
+nav:
+  - Home: index.md
+  - Exam Preparation:
+      - Study plan and readiness: exam-preparation.md
+      - Objective coverage map: objective-map.md
+      - Six practical labs: hands-on-labs.md
+      - Weighted mock exam: mock-exam.md
+  - Microsoft Learn Paths:
+      - Fundamentals Part 1: learning-path-part-1.md
+      - Fundamentals Part 2: learning-path-part-2.md
+  - Study Modules:
+      - Responsible AI: responsible-ai.md
+      - Copilot features: copilot-features.md
+      - Data and architecture: data-architecture.md
+      - Prompt engineering: prompt-engineering.md
+      - Developer productivity: productivity.md
+      - Privacy and safeguards: privacy-safeguards.md
+  - Foundation Questions: practice-questions.md
